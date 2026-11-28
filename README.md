@@ -1,132 +1,70 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=2600&pause=900&color=20C997&center=true&vCenter=true&width=720&height=58&lines=XIAOPU;AI+Product+Builder;Writer+%26+Open-source+Creator" alt="Xiaopu — AI Product Builder" />
-
-<p>把新出现的 AI 能力，做成真正有人使用的产品。</p>
-<sub>Building useful systems at the intersection of product, design and code.</sub>
-
-<br/><br/>
-
-<a href="https://lollipop.plus/"><img src="https://img.shields.io/badge/Lollipop-Live-FF6B85?style=flat-square&logoColor=white" alt="Lollipop" /></a>&nbsp;
-<a href="https://xiaopu-ai.github.io/TO-DO-Panel/"><img src="https://img.shields.io/badge/TO--DO_Panel-macOS-20C997?style=flat-square&logo=apple&logoColor=white" alt="TO-DO Panel" /></a>&nbsp;
-<a href="https://xiaopu-ai.github.io/"><img src="https://img.shields.io/badge/Interactive_Profile-Enter-7F8DFF?style=flat-square&logo=githubpages&logoColor=white" alt="Interactive profile" /></a>
-
-</div>
-
----
-
-## 01 / What I build
-
-I turn emerging AI capabilities into products, open-source systems and practical workflows — with an emphasis on clarity, usefulness and shipping.
-
-<div align="center">
-
-| Product | What it does | Signal |
-| --- | --- | --- |
-| [**Lollipop**](https://lollipop.plus/) | AI interview product covering job understanding, résumé optimization, simulation and structured review. | ![](https://img.shields.io/badge/7k%2B-users-FF6B85?style=flat-square) |
-| [**TO-DO Panel**](https://xiaopu-ai.github.io/TO-DO-Panel/) | Turns the Mac notch into a local-first workspace for tasks, notes, links, recording and AI reminders. | ![](https://img.shields.io/badge/2k%2B-users-20C997?style=flat-square) |
-
-</div>
-
-## 02 / Featured open source
-
-| Project | What it does | Stars |
-| --- | --- | --- |
-| [`web-design`](https://github.com/xiaopu-ai/web-design) | A spec-first Claude Code skill for designing beautiful, consistent and memorable web pages. | ![](https://img.shields.io/github/stars/xiaopu-ai/web-design?style=flat-square&logo=github&label=&color=20C997) |
-| [`web-clone-prompt`](https://github.com/xiaopu-ai/web-clone-prompt) | Turns authorized URLs and screenshots into structured, implementation-ready clone prompts. | ![](https://img.shields.io/github/stars/xiaopu-ai/web-clone-prompt?style=flat-square&logo=github&label=&color=20C997) |
-| [`TO-DO-Panel`](https://github.com/xiaopu-ai/TO-DO-Panel) | Local-first macOS productivity surface built around the notch. | ![](https://img.shields.io/github/stars/xiaopu-ai/TO-DO-Panel?style=flat-square&logo=github&label=&color=20C997) |
-| [`claude-md-builder-skill`](https://github.com/xiaopu-ai/claude-md-builder-skill) | Generates high-quality CLAUDE.md files through guided, multi-turn dialogue. | ![](https://img.shields.io/github/stars/xiaopu-ai/claude-md-builder-skill?style=flat-square&logo=github&label=&color=20C997) |
-
-<div align="center">
-
-<sub>Products are temporary. Useful systems compound.</sub>
-
-</div>
-
-## 03 / Working stack
-
-<div align="center">
-
-**Daily**&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=111" alt="React" />
-<img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS" />
-
-**AI**&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white" alt="Codex" />
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
-<img src="https://img.shields.io/badge/Prompt_Systems-20C997?style=flat-square&logoColor=white" alt="Prompt systems" />
-<img src="https://img.shields.io/badge/AI_Native_Product-7F8DFF?style=flat-square&logoColor=white" alt="AI native product" />
-
-**Focus**&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/Product_Strategy-0D1117?style=flat-square" alt="Product strategy" />
-<img src="https://img.shields.io/badge/Design_Systems-0D1117?style=flat-square" alt="Design systems" />
-<img src="https://img.shields.io/badge/Open_Source-0D1117?style=flat-square&logo=github" alt="Open source" />
-<img src="https://img.shields.io/badge/Writing-0D1117?style=flat-square" alt="Writing" />
-
-</div>
-
-<details>
-<summary><b>How I work</b> — product judgment × design clarity × machine scale</summary>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/masthead-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/masthead-light.png" />
+  <img src="./assets/masthead-light.png" width="100%" alt="小普 · 把新出现的 AI 能力，做成真正有人用的东西" />
+</picture>
 
 <br/>
 
-- Start from a real problem rather than a technology demo.
-- Use specifications and design systems to make intent legible.
-- Ship early, observe real usage and keep the feedback loop short.
-- Turn reusable decisions into tools, prompts and open-source skills.
+你好，我是小普，在上海做 AI 产品。
+
+工作里反复碰到的麻烦事，我习惯做成顺手的工具、能直接拿去跑的开源 Skill，或者一篇讲清楚的文章。我看重两件事：做出来的东西是不是真有人每天在用，以及踩过的坑能不能写成规矩，留给下一次。
+
+<br/>
+
+## 在做的产品
+
+**[Lollipop](https://lollipop.plus/)**　AI 面试练习：从岗位理解、简历优化，到实时模拟面试和结构化复盘。7k+ 用户。
+
+**[TO-DO Panel](https://xiaopu-ai.github.io/TO-DO-Panel/)**　把 Mac 的刘海变成随手可用的本地工作台：待办、随笔记、链接、录音、AI 完成提醒。2k+ 用户，[开源](https://github.com/xiaopu-ai/TO-DO-Panel)。
+
+<a href="https://xiaopu-ai.github.io/TO-DO-Panel/"><img src="./assets/todo-panel.jpg" width="100%" alt="TO-DO Panel 官网" /></a>
+
+<br/>
+
+## 开源
+
+### 最近：[xiaopu-motion-generator](https://github.com/xiaopu-ai/xiaopu-motion-generator)
+
+<a href="https://github.com/xiaopu-ai/xiaopu-motion-generator"><img src="./assets/motion-generator.webp" width="100%" alt="用 xiaopu-motion-generator 做出来的讲解视频画面" /></a>
+
+只给 AI 一个主题，做出一条知识讲解视频：口播、Remotion 代码画的动画、配乐音效、字幕，十一个环节每一步由人拍板。我在抖音更新的「AI 扫盲」系列，画面和声音就是这样做出来的。
+
+### 其他
+
+| 项目 | 做什么 |
+|---|---|
+| [web-design](https://github.com/xiaopu-ai/web-design) | 先写规范、再写代码，让 Claude Code 做出好看又统一的网页 |
+| [web-clone-prompt](https://github.com/xiaopu-ai/web-clone-prompt) | 把授权的网址和截图，变成能直接交给 agent 实现的复刻提示词 |
+| [footage-to-vlog](https://github.com/xiaopu-ai/footage-to-vlog) | 把一批实拍素材交给 agent，剪出访谈、产品片、卡点燃剪、品牌口号四种风格的成片 |
+| [TO-DO-Panel](https://github.com/xiaopu-ai/TO-DO-Panel) | 上面那个刘海工作台的源码 |
+
+<details>
+<summary>更多小工具和插件</summary>
+
+<br/>
+
+| 项目 | 做什么 |
+|---|---|
+| [dsh-plugin-media](https://github.com/xiaopu-ai/dsh-plugin-media) | DeepSeek Harness 插件：一个页面看抖音、小红书、公众号、视频号多个账号的数据，数据只在本机 |
+| [dsh-plugin-crm](https://github.com/xiaopu-ai/dsh-plugin-crm) | DeepSeek Harness 插件：把几个系统导出的客户表拖进来，清洗、合并、分层 |
+| [dsh-plugin-promo](https://github.com/xiaopu-ai/dsh-plugin-promo) | DeepSeek Harness 插件：把产品照片和说明交给 AI，六步做出一条宣传片 |
+| [pitch-deck](https://github.com/xiaopu-ai/pitch-deck) | 让 AI 帮你做提案和汇报：大屏给对方看，自己另开一屏看手卡 |
+| [claude-md-builder-skill](https://github.com/xiaopu-ai/claude-md-builder-skill) | 多轮对话，帮你写出一份好用的 CLAUDE.md |
+| [resume-review](https://github.com/xiaopu-ai/resume-review) | 简历诊断与改写：先评分、再澄清、确认后改稿 |
+| [swarm-build](https://github.com/xiaopu-ai/swarm-build) | 让一群 AI 光标把你的网页搭出来的加载效果 |
+| [mimo-v2.6-zh](https://github.com/xiaopu-ai/mimo-v2.6-zh) | MiMo-V2.6 技术报告中文全译，带逐段中英对照阅读器 |
 
 </details>
 
-## 04 / Writing in public
+<br/>
 
-I write about AI products, product operations, design systems and what actually happens between a prototype and something people keep using.
+## 写字、做视频、讲课
 
-<div align="center">
+做过的产品和踩过的坑，我会写成文章，发在 [人人都是产品经理](https://www.woshipm.com/u/1535316) · [少数派](https://sspai.com/u/zuhihd87/updates) · [优设](https://www.uisdc.com/u/826688/home) · [X](https://x.com/xiaopu_ai)。现在在给出版社写一本《AI效率手册》，还没出版。
 
-<a href="https://www.woshipm.com/u/1535316"><img src="https://img.shields.io/badge/Product-人人都是产品经理-1889D0?style=flat-square" alt="Product" /></a>&nbsp;
-<a href="https://sspai.com/u/zuhihd87/updates"><img src="https://img.shields.io/badge/Minority-少数派-E53935?style=flat-square" alt="Minority" /></a>&nbsp;
-<a href="https://www.uisdc.com/u/826688/home"><img src="https://img.shields.io/badge/Youshe-优设-F08A24?style=flat-square" alt="Youshe" /></a>&nbsp;
-<a href="https://x.com/xiaopu_ai?s=11"><img src="https://img.shields.io/badge/Twitter-@xiaopu__ai-000000?style=flat-square&logo=x&logoColor=white" alt="Twitter" /></a>
+平时也在抖音、小红书做 AI 讲解视频，教 AI 产品经理课，也给企业做 AI 培训。
 
-</div>
+<br/>
 
-## 05 / GitHub signals
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=xiaopu-ai&show_icons=true&title_color=20C997&text_color=c9d1d9&icon_color=20C997&bg_color=00000000&hide_border=true&include_all_commits=true&rank_icon=github" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=xiaopu-ai&show_icons=true&title_color=159A75&text_color=24292f&icon_color=159A75&bg_color=00000000&hide_border=true&include_all_commits=true&rank_icon=github" />
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=xiaopu-ai&show_icons=true&title_color=20C997&text_color=c9d1d9&icon_color=20C997&bg_color=00000000&hide_border=true&include_all_commits=true&rank_icon=github" height="178" alt="Xiaopu GitHub stats" />
-</picture>
-&nbsp;
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=xiaopu-ai&title_color=20C997&text_color=c9d1d9&bg_color=00000000&hide_border=true&layout=compact&langs_count=8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=xiaopu-ai&title_color=159A75&text_color=24292f&bg_color=00000000&hide_border=true&layout=compact&langs_count=8" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=xiaopu-ai&title_color=20C997&text_color=c9d1d9&bg_color=00000000&hide_border=true&layout=compact&langs_count=8" height="178" alt="Top languages" />
-</picture>
-
-</div>
-
-## 06 / Full interactive profile
-
-<a href="https://xiaopu-ai.github.io/">
-  <img src="./profile-preview.png" width="100%" alt="Open Xiaopu interactive profile" />
-</a>
-
-<div align="center">
-
-<a href="https://xiaopu-ai.github.io/"><strong>OPEN THE INTERACTIVE EXPERIENCE ↗</strong></a>
-
-<br/><br/>
-
-<sub>Shanghai · building products worth shipping</sub>
-
-<br/><br/>
-
-[![](https://komarev.com/ghpvc/?username=xiaopu-ai&color=20C997&style=flat-square&label=PROFILE+VIEWS)](https://github.com/xiaopu-ai)
-
-</div>
+<sub>上海 · 闲时唱歌，喜欢布偶猫、桌宠和 AI 硬件 · <a href="https://xiaopu-ai.github.io/">交互版主页 ↗</a></sub>
