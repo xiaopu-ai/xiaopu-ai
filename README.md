@@ -6,8 +6,6 @@
 
 <br/>
 
-你好，我是小普，在上海做 AI 产品。
-
 工作里反复碰到的麻烦事，我习惯做成顺手的工具、能直接拿去跑的开源 Skill，或者一篇讲清楚的文章。我看重两件事：做出来的东西是不是真有人每天在用，以及踩过的坑能不能写成规矩，留给下一次。
 
 <br/>
@@ -15,6 +13,10 @@
 ## 在做的产品
 
 **[Lollipop](https://lollipop.plus/)**　AI 面试练习：从岗位理解、简历优化，到实时模拟面试和结构化复盘。7k+ 用户。
+
+<a href="https://lollipop.plus/"><img src="./assets/lollipop.jpg" width="100%" alt="Lollipop 官网" /></a>
+
+<br/>
 
 **[TO-DO Panel](https://xiaopu-ai.github.io/TO-DO-Panel/)**　把 Mac 的刘海变成随手可用的本地工作台：待办、随笔记、链接、录音、AI 完成提醒。2k+ 用户，[开源](https://github.com/xiaopu-ai/TO-DO-Panel)。
 
@@ -67,4 +69,4 @@
 
 <br/>
 
-<sub>上海 · 闲时唱歌，喜欢布偶猫、桌宠和 AI 硬件 · <a href="https://xiaopu-ai.github.io/">交互版主页 ↗</a></sub>
+<sub>闲时唱歌，喜欢布偶猫、桌宠和 AI 硬件 · <a href="https://xiaopu-ai.github.io/">交互版主页 ↗</a></sub>
